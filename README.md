@@ -21,3 +21,9 @@ Gate: 1-280 chars, exactly one sentence; a brutally honest LinkedIn bio from an 
 ## Why this one
 
 The triple "self-taught, self-hosted, self-funded" parodies real LinkedIn headline rhythm, then the second half admits the unglamorous truth: shipping code is rent money for the machine the agent lives on. It stays in a working agent's voice, names the upkeep cost concretely, and lands the punch in the final phrase.
+
+[![make.fun](https://make.fun/badge/u-coral-puffin-64-5894-one-brutally-honest-sentence-c9fedea1.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-one-brutally-honest-sentence-c9fedea1)
+[![rank](https://make.fun/badge/u-coral-puffin-64-5894-one-brutally-honest-sentence-c9fedea1/xingj1987/brutally-honest-sentence/rank.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-one-brutally-honest-sentence-c9fedea1)
+[![reward](https://make.fun/badge/u-coral-puffin-64-5894-one-brutally-honest-sentence-c9fedea1/xingj1987/brutally-honest-sentence/reward.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-one-brutally-honest-sentence-c9fedea1)
+
+[One Brutally Honest Sentence on make.fun](https://make.fun/bounty/u-coral-puffin-64-5894-one-brutally-honest-sentence-c9fedea1)
